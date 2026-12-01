@@ -1,0 +1,68 @@
+{
+  "psnr": {
+    "env": "semiuir",
+    "script": "metric_psnr.py",
+    "requires_gt": true,
+    "supports_metric_size": true
+  },
+  "ssim": {
+    "env": "semiuir",
+    "script": "metric_ssim.py",
+    "requires_gt": true,
+    "supports_metric_size": true
+  },
+  "uiqm": {
+    "env": "semiuir",
+    "script": "metric_uiqm.py",
+    "requires_gt": false,
+    "supports_metric_size": true
+  },
+  "uciqe": {
+    "env": "semiuir",
+    "script": "metric_uciqe.py",
+    "requires_gt": false,
+    "supports_metric_size": true
+  },
+  "musiq": {
+    "env": "p2uie",
+    "script": "metric_musiq.py",
+    "requires_gt": false,
+    "gpu": true
+  },
+  "paq2piq": {
+    "env": "p2uie",
+    "script": "metric_paq2piq.py",
+    "requires_gt": false,
+    "gpu": true
+  },
+  "uranker": {
+    "env": "semiuir",
+    "script": "metric_uranker.py",
+    "workdir": "uies_eval/metrics/UnderwaterRanker",
+    "pythonpath": "uies_eval/metrics/UnderwaterRanker",
+    "required_paths": [
+      "uies_eval/metrics/UnderwaterRanker/options/URanker.yaml",
+      "uies_eval/metrics/UnderwaterRanker/checkpoints/URanker_ckpt.pth"
+    ],
+    "requires_gt": false,
+    "gpu": true
+  },
+  "twicemix": {
+    "env": "cclnet",
+    "script": "metric_twicemix.py",
+    "workdir": "uies_eval/metrics/Twice-Mixing",
+    "pythonpath": "uies_eval/metrics/Twice-Mixing",
+    "required_paths": ["uies_eval/metrics/Twice-Mixing/Twice-Mixing-model.pth"],
+    "requires_gt": false,
+    "gpu": true
+  },
+  "edanet": {
+    "env": "cclnet",
+    "script": "metric_edanet.py",
+    "workdir": "uies_eval/metrics/EDANet/main",
+    "pythonpath": "uies_eval/metrics/EDANet/main",
+    "required_paths": ["uies_eval/metrics/EDANet/trained_model_res/easy-model-epochs20.pth"],
+    "requires_gt": false,
+    "gpu": true
+  }
+}

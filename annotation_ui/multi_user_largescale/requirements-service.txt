@@ -1,0 +1,3 @@
+# Runtime versions matched to the previously deployed annotation service.
+gradio==6.26.0
+Pillow==12.3.0

@@ -1,0 +1,63 @@
+{
+  "hclr": {
+    "runner": "conda",
+    "env": "hclr-net",
+    "script": "infer_hclr.py",
+    "workdir": "uies_eval/methods/HCLR-Net/HCLR-Net-main"
+  },
+  "pugan": {
+    "runner": "conda",
+    "env": "pugan",
+    "script": "infer_pugan.py",
+    "workdir": "uies_eval/methods/PUGAN_TIP2023"
+  },
+  "semiuir": {
+    "runner": "conda",
+    "env": "semiuir",
+    "script": "infer_semiuir.py",
+    "workdir": "uies_eval/methods/semi-uir"
+  },
+  "p2uie": {
+    "runner": "conda",
+    "env": "p2uie",
+    "script": "infer_p2uie.py",
+    "workdir": "uies_eval/methods/P2-UIE"
+  },
+  "sdarnet": {
+    "runner": "conda",
+    "env": "sdarnet",
+    "script": "infer_sdarnet.py",
+    "workdir": "uies_eval/methods/SDAR-Net"
+  },
+  "faplus": {
+    "runner": "conda",
+    "env": "faplus",
+    "script": "infer_faplus.py",
+    "workdir": "uies_eval/methods/FiveAPlus-Network"
+  },
+  "cclnet": {
+    "runner": "conda",
+    "env": "cclnet",
+    "script": "infer_cclnet2.py",
+    "workdir": "uies_eval/methods/CCL-Net"
+  },
+  "rqul": {
+    "runner": "conda",
+    "env": "p2uie",
+    "script": "infer_rqul.py",
+    "workdir": "uies_eval/methods/RQUL-UIE"
+  },
+  "ssuie": {
+    "runner": "conda",
+    "env": "ssuie",
+    "script": "infer_ssuie.py",
+    "workdir": "uies_eval/methods/SS-UIE"
+  },
+  "mmle": {
+    "runner": "current",
+    "script": "infer_mmle.py",
+    "workdir": "uies_eval/methods/MMLE_code",
+    "mode": "external",
+    "allow_empty_output": true
+  }
+}

@@ -1,0 +1,308 @@
+/* Task two uses the viewport; task one keeps its existing layout. */
+.gradio-container:has(#annotation-app.task2-active) {
+    width: 100% !important;
+    max-width: none !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    overflow: visible !important;
+}
+
+.gradio-container:has(#annotation-app.task2-active) > .main {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+#annotation-app.task2-active {
+    width: 100%;
+    max-width: none !important;
+    padding: 8px 12px !important;
+    gap: 6px !important;
+}
+
+#annotation-app.task2-active #annotation-title h1 {
+    margin: 0 !important;
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+#annotation-app.task2-active #annotation-controls {
+    gap: 8px !important;
+}
+
+#annotation-app.task2-active #annotation-controls > .block {
+    padding: 4px 8px;
+}
+
+#annotation-app.task2-active #annotation-controls button,
+#annotation-app.task2-active #annotation-nav button {
+    min-height: 32px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#annotation-app.task2-active #lock-status,
+#annotation-app.task2-active #annotation-status,
+#annotation-app.task2-active #annotation-instruction,
+#annotation-app.task2-active #annotation-hint {
+    min-height: 0 !important;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+#annotation-app.task2-active #lock-status p,
+#annotation-app.task2-active #annotation-instruction p,
+#annotation-app.task2-active #annotation-hint p {
+    margin: 0 !important;
+    font-size: 12px;
+    line-height: 1.25;
+}
+
+#annotation-app.task2-active #annotation-status p {
+    margin: 0 !important;
+    font-size: 13px;
+    line-height: 1.3;
+}
+
+#annotation-app.task2-active #candidate-display {
+    width: 100%;
+    min-height: 0 !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    border: 0;
+}
+
+#annotation-app.task2-active #candidate-display .html-container {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    padding: 0 !important;
+}
+
+#annotation-app.task2-active #task1-choices {
+    display: none !important;
+}
+
+#annotation-app.task2-active footer {
+    min-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+#annotation-app .candidate-grid.task2-grid {
+    --pair-side: 120px;
+    --pair-columns: 5;
+    --pair-rows: 2;
+    --pair-label-height: 26px;
+    --pair-gap: 8px;
+    --pair-image-gap: 4px;
+    --pair-label-gap: 4px;
+    --pair-card-padding: 4px;
+    --pair-border: 2px;
+    --pair-card-width: 132px;
+    --pair-grid-width: 692px;
+    box-sizing: border-box;
+    display: flex !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: var(--pair-gap);
+    width: var(--pair-grid-width);
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0;
+}
+
+#annotation-app .task2-grid .pair-card {
+    box-sizing: border-box;
+    display: flex;
+    flex: 0 0 var(--pair-card-width);
+    flex-direction: column;
+    gap: var(--pair-label-gap);
+    align-items: stretch;
+    width: var(--pair-card-width);
+    min-width: 0;
+    padding: var(--pair-card-padding);
+    border: var(--pair-border) solid #cbd5e1;
+    border-radius: 6px;
+    background: #fff;
+    overflow: visible;
+}
+
+#annotation-app .task2-grid .pair-label {
+    box-sizing: border-box;
+    display: block;
+    flex: 0 0 var(--pair-label-height);
+    width: 100%;
+    height: var(--pair-label-height);
+    min-width: 0 !important;
+    min-height: 0 !important;
+    margin: 0;
+    padding: 0 2px;
+    border: 0;
+    border-radius: 3px;
+    color: #334155;
+    background: #f1f5f9;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: var(--pair-label-height);
+    text-align: center;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+#annotation-app .task2-grid .pair-label:hover {
+    background: #dbeafe;
+}
+
+#annotation-app .task2-grid .pair-label:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}
+
+#annotation-app .task2-grid .pair-card.is-selected {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 1px #2563eb;
+}
+
+#annotation-app .task2-grid .pair-card.is-selected .pair-label,
+#annotation-app .task2-grid .pair-label[aria-pressed="true"] {
+    color: #fff;
+    background: #2563eb;
+}
+
+#annotation-app .task2-grid .pair-images {
+    display: flex;
+    flex-direction: column;
+    gap: var(--pair-image-gap);
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+#annotation-app .task2-grid[data-layout-orientation="horizontal"] .pair-images {
+    flex-direction: row;
+}
+
+#annotation-app .task2-grid .pair-image {
+    position: relative;
+    box-sizing: border-box;
+    flex: 0 0 var(--pair-side);
+    width: var(--pair-side);
+    height: var(--pair-side);
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+}
+
+#annotation-app .task2-grid .pair-image > a {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+#annotation-app .task2-grid .pair-image img {
+    box-sizing: border-box;
+    display: block;
+    width: var(--pair-side) !important;
+    height: var(--pair-side) !important;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    object-fit: fill;
+}
+
+#annotation-app .task2-grid .pair-kind {
+    position: absolute;
+    bottom: 2px;
+    left: 2px;
+    padding: 1px 4px;
+    border-radius: 2px;
+    color: #fff;
+    background: rgb(15 23 42 / 75%);
+    font-size: 10px;
+    line-height: 1.3;
+    pointer-events: none;
+}
+
+@media (max-width: 900px) {
+    #annotation-app.task2-active {
+        padding: 6px 8px !important;
+        gap: 4px !important;
+    }
+
+    #annotation-app.task2-active #annotation-title,
+    #annotation-app.task2-active #lock-status,
+    #annotation-app.task2-active #annotation-account {
+        display: none !important;
+    }
+
+    #annotation-app.task2-active #annotation-controls {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: 4px !important;
+    }
+
+    #annotation-app.task2-active #annotation-controls > * {
+        width: 100% !important;
+        min-width: 0 !important;
+        margin: 0;
+    }
+
+    #annotation-app.task2-active #annotation-controls > .form {
+        display: contents !important;
+    }
+
+    #annotation-app.task2-active #annotation-dataset,
+    #annotation-app.task2-active #annotation-task,
+    #annotation-app.task2-active #annotation-toggle,
+    #annotation-app.task2-active #annotation-logout {
+        width: 100% !important;
+        min-width: 0 !important;
+        margin: 0;
+    }
+
+    #annotation-app.task2-active #annotation-dataset { order: 1; }
+    #annotation-app.task2-active #annotation-task { order: 2; }
+    #annotation-app.task2-active #annotation-toggle { order: 3; }
+    #annotation-app.task2-active #annotation-logout { order: 4; }
+
+    #annotation-app.task2-active #annotation-controls > .block {
+        padding: 2px 4px;
+    }
+
+    #annotation-app.task2-active #annotation-controls label,
+    #annotation-app.task2-active #annotation-status p {
+        font-size: 11px;
+        line-height: 1.2;
+    }
+
+    #annotation-app.task2-active #annotation-controls button {
+        font-size: 12px;
+    }
+
+    #annotation-app.task2-active #annotation-nav {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 4px;
+    }
+
+    #annotation-app.task2-active #annotation-nav > button {
+        width: 100%;
+        min-width: 0;
+        padding: 4px 2px;
+        font-size: 11px;
+        line-height: 1.2;
+    }
+}
